@@ -3,7 +3,7 @@
 #### Prototype
 Needs ironing out and tying together 
 - define the metadata that we need for running into the workflow - everything that is in the {indicator} package 
-TODO: developers to review the indicators in the {indicator} package and sign them off
+TODO: developers to review the indicators in the {indicator} package and sign them off, here is the [issue](https://github.com/dataobservatory-eu/indicator/issues/10)
 - **iotables** here is a very-very detailed [enhancement issue](https://github.com/rOpenGov/iotables/issues/8) if anybody wants to try her/his hand on this package and create environmental impact analysis.  Also, there is the issue of implementing good coding practices.  I did a lot, and currently the package is CRAN-ready, but some minor improvements could be made - if anybody wants to do that, go ahead, if not, I'll close this [issue](https://github.com/rOpenGov/iotables/issues/3).
 - bookdown - we need to work on the automated organisation of the metadata files inside the long-form docs 
 TODO: Daniel to share his original workflow 
